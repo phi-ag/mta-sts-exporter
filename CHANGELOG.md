@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.7.120](https://github.com/phi-ag/mta-sts-exporter/compare/v1.7.119...v1.7.120) (2026-12-04)
+
+
+### Miscellaneous Chores
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 218b3cb ([c17c9a7](https://github.com/phi-ag/mta-sts-exporter/commit/c17c9a75a50b3bee84906417da7b4401311d66e0))
+* **deps:** update module github.com/spf13/afero to v1.16.1 ([46030db](https://github.com/phi-ag/mta-sts-exporter/commit/46030db426878218b555480cd2fcc90e007070e2))
+* **deps:** update phiag/mta-sts-exporter docker tag to v1.7.119 ([afd43b0](https://github.com/phi-ag/mta-sts-exporter/commit/afd43b0742effa26b58438544d0a71d7c5a20904))
+
 ## [1.7.119](https://github.com/phi-ag/mta-sts-exporter/compare/v1.7.118...v1.7.119) (2026-11-25)
 
 
