@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.7.120](https://github.com/phi-ag/mta-sts-exporter/compare/v1.7.119...v1.7.120) (2026-12-11)
+
+
+### Miscellaneous Chores
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 218b3cb ([c17c9a7](https://github.com/phi-ag/mta-sts-exporter/commit/c17c9a75a50b3bee84906417da7b4401311d66e0))
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 9616212 ([717b96f](https://github.com/phi-ag/mta-sts-exporter/commit/717b96fefa9ad1f9aca7f3943c3e7b1be98c05e3))
+* **deps:** update dependency golangci/golangci-lint to v2.16.0 ([5381ed5](https://github.com/phi-ag/mta-sts-exporter/commit/5381ed5a5ff1c0d28816c9bf9705e54bee5fa731))
+* **deps:** update go module directive to v1.27.5 ([dd9bb29](https://github.com/phi-ag/mta-sts-exporter/commit/dd9bb29bec41df756a373a2b94ef829791c8b9ef))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([509f426](https://github.com/phi-ag/mta-sts-exporter/commit/509f4266910a016e47c307ea5f700219f09c4978))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([abac9e5](https://github.com/phi-ag/mta-sts-exporter/commit/abac9e56a0a1f9247e3379ddcbdd77dff337964c))
+* **deps:** update module github.com/spf13/afero to v1.16.1 ([46030db](https://github.com/phi-ag/mta-sts-exporter/commit/46030db426878218b555480cd2fcc90e007070e2))
+* **deps:** update module golang.org/x/sys to v0.51.0 ([cf13dc6](https://github.com/phi-ag/mta-sts-exporter/commit/cf13dc61efa8ad5973c020a3407ac05eaa7f35e5))
+* **deps:** update module golang.org/x/text to v0.45.0 ([e807220](https://github.com/phi-ag/mta-sts-exporter/commit/e8072201c010454656aa6a4106a664a26057f70d))
+* **deps:** update phiag/mta-sts-exporter docker tag to v1.7.119 ([afd43b0](https://github.com/phi-ag/mta-sts-exporter/commit/afd43b0742effa26b58438544d0a71d7c5a20904))
+
 ## [1.7.119](https://github.com/phi-ag/mta-sts-exporter/compare/v1.7.118...v1.7.119) (2026-11-25)
 
 
