@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.121](https://github.com/phi-ag/mta-sts-exporter/compare/v1.7.120...v1.7.121) (2026-12-12)
+
+
+### Miscellaneous Chores
+
+* **deps:** update phiag/mta-sts-exporter docker tag to v1.7.120 ([74aa080](https://github.com/phi-ag/mta-sts-exporter/commit/74aa0808633e03acbaeb12932a7b64c192992d35))
+
 ## [1.7.120](https://github.com/phi-ag/mta-sts-exporter/compare/v1.7.119...v1.7.120) (2026-12-11)
 
 
