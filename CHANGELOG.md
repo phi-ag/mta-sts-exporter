@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.7.121](https://github.com/phi-ag/mta-sts-exporter/compare/v1.7.120...v1.7.121) (2026-12-19)
+
+
+### Miscellaneous Chores
+
+* **deps:** update googleapis/release-please-action digest to 27f1e90 ([da18223](https://github.com/phi-ag/mta-sts-exporter/commit/da18223704bf4dddafcb35cd0f5f395bce89837b))
+* **deps:** update googleapis/release-please-action digest to 551209b ([ff7295b](https://github.com/phi-ag/mta-sts-exporter/commit/ff7295b28f95ea1b2a9293d500cd4031ee50dca7))
+* **deps:** update module github.com/ko-build/ko to v0.19.2 ([a3e1e14](https://github.com/phi-ag/mta-sts-exporter/commit/a3e1e14f375809a78ea02c27c3ae6f57ac10b74f))
+* **deps:** update phiag/mta-sts-exporter docker tag to v1.7.120 ([74aa080](https://github.com/phi-ag/mta-sts-exporter/commit/74aa0808633e03acbaeb12932a7b64c192992d35))
+
 ## [1.7.120](https://github.com/phi-ag/mta-sts-exporter/compare/v1.7.119...v1.7.120) (2026-12-11)
 
 
